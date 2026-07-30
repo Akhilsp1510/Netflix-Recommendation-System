@@ -1,0 +1,11 @@
+,Data Type,Missing Values,Unique Values
+show_id,str,0,8787
+type,str,0,2
+title,str,0,8787
+director,str,0,4528
+country,str,0,86
+date_added,str,0,1713
+release_year,int64,0,74
+rating,str,0,14
+duration,str,0,220
+listed_in,str,0,513
