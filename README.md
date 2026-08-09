@@ -70,10 +70,6 @@ streamlit run streamlit_app/app.py
 
 ---
 
-## 📊 Exploratory Data Analysis
-
-![Movies vs TV Shows](screenshots/movies_vs_tvshows.png)
-
 # 🎥 Demo Video
 
 A short demo of the application is available in:
