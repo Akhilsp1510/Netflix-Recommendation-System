@@ -72,9 +72,9 @@ streamlit run streamlit_app/app.py
 
 # 🎥 Demo Video
 
-A short demo of the application is available in:
+A short demo of the application is available here:
 
-`assets/demo.mp4`
+▶ Watch the Demo Video
 
 ## Future Improvements
 
