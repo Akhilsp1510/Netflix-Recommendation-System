@@ -76,8 +76,24 @@ A short demo of the application is available here:
 
 ▶ Watch the Demo Video
 
-## Future Improvements
+---
 
-- Movie posters
-- Genre filters
-- User authentication
+#🚀 Future Improvements
+Movie posters using TMDB API
+Genre filters
+User authentication
+Personalized recommendations
+Hybrid recommendation system
+
+---
+
+👨‍💻 Author
+
+Akhileshwar S Pol
+
+Computer Science Engineering Student
+
+Dayananda Sagar University
+
+GitHub: https://github.com/Akhilsp1510
+----
